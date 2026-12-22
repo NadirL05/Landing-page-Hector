@@ -26,7 +26,7 @@ const SITE_URL = "https://hector.agentimpact.fr";
 
 export const metadata: Metadata = {
   title: {
-    default: "Hector — pas un logiciel, un collaborateur | Pour CGPI",
+    default: "Hector IA pour CGPI : un collaborateur, pas un logiciel",
     template: "%s | Hector",
   },
   description:
