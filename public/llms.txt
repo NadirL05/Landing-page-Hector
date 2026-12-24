@@ -30,7 +30,7 @@ Tarifs affichés sur le site :
 ## Liens
 
 - Site : https://hector.agentimpact.fr
-- Démo : https://calendly.com/nadir-lahyani-agentimpact/30min
+- Démo : https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min
 - Agent Skills index : https://hector.agentimpact.fr/.well-known/agent-skills/index.json
 - MCP server card : https://hector.agentimpact.fr/.well-known/mcp/server-card.json
 

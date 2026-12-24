@@ -23,7 +23,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-chrome";
 // Patrimonial" → "Bilan patrimonial" (pas un nom de marque déposé).
 
 // Prise de RDV Calendly, en option secondaire sous les CTA de paiement.
-const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/30min";
+const CALENDLY_URL = "https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min";
 
 // Audit sécu 24/08 (SEC-13), puis refonte 25/08 (SEC-14) : ces liens
 // pointaient DIRECTEMENT vers /sign-up (créait un compte sans paiement, cf.
