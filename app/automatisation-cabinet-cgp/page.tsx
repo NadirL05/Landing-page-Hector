@@ -7,13 +7,13 @@ import { OG_IMAGE } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Automatisation d'un cabinet CGP",
   description:
-    "Allégez les tâches répétitives d'un cabinet de gestion de patrimoine avec Hector : suivi, points d'attention, brouillons de relance et préparation de livrables.",
+    "Allégez les tâches répétitives de votre cabinet de gestion de patrimoine avec Hector : suivi, points d'attention, brouillons de relance et livrables.",
   alternates: { canonical: "/automatisation-cabinet-cgp" },
   robots: { index: true, follow: true },
   openGraph: {
     title: "Automatisation d'un cabinet CGP | Hector",
     description:
-      "Allégez les tâches répétitives d'un cabinet de gestion de patrimoine avec Hector : suivi, points d'attention, brouillons de relance et préparation de livrables.",
+      "Allégez les tâches répétitives de votre cabinet de gestion de patrimoine avec Hector : suivi, points d'attention, brouillons de relance et livrables.",
     url: "https://hector.agentimpact.fr/automatisation-cabinet-cgp",
     siteName: "Hector",
     locale: "fr_FR",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalRow, LegalSection, LegalShell } from "@/components/legal-shell";
+import { OG_IMAGE } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Mentions légales",
@@ -7,6 +8,16 @@ export const metadata: Metadata = {
     "Mentions légales de hector.agentimpact.fr : éditeur, hébergeur, propriété intellectuelle et droit applicable.",
   alternates: { canonical: "/mentions-legales" },
   robots: { index: true, follow: true },
+  openGraph: {
+    title: "Mentions légales | Hector",
+    description:
+      "Mentions légales de hector.agentimpact.fr : éditeur, hébergeur, propriété intellectuelle et droit applicable.",
+    url: "https://hector.agentimpact.fr/mentions-legales",
+    siteName: "Hector",
+    locale: "fr_FR",
+    type: "website",
+    images: [OG_IMAGE],
+  },
 };
 
 const EMAIL = "nadir.lahyani@agentimpact.fr";
