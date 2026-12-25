@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { LegalSection, LegalShell } from "@/components/legal-shell";
+import { OG_IMAGE } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Politique de confidentialité",
@@ -7,6 +8,16 @@ export const metadata: Metadata = {
     "Comment hector.agentimpact.fr collecte, utilise et protège vos données personnelles, conformément au RGPD.",
   alternates: { canonical: "/confidentialite" },
   robots: { index: true, follow: true },
+  openGraph: {
+    title: "Politique de confidentialité | Hector",
+    description:
+      "Comment hector.agentimpact.fr collecte, utilise et protège vos données personnelles, conformément au RGPD.",
+    url: "https://hector.agentimpact.fr/confidentialite",
+    siteName: "Hector",
+    locale: "fr_FR",
+    type: "website",
+    images: [OG_IMAGE],
+  },
 };
 
 const EMAIL = "nadir.lahyani@agentimpact.fr";

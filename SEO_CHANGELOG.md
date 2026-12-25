@@ -2,6 +2,18 @@
 
 Journal des changements SEO, du plus récent au plus ancien. Chaque entrée renvoie à l'audit qui la justifie et dit comment la vérifier.
 
+## 2026-12-25 : méta descriptions et URL Open Graph (AGE-198, AGE-200)
+
+Source : signalement Ahrefs du 19/12/2026, mesures en ligne du 24/12/2026, accord de Nadir du 25/12/2026. Branche `seo/meta-descriptions-2026-12-25`.
+
+| Changement | Fichiers | Vérification |
+|---|---|---|
+| Description de l'accueil : 162 → 154 caractères. Sens inchangé, « Demandez un bilan sur WhatsApp » conservé (décision du 27/10/2026). | `app/layout.tsx` | longueur dans le HTML généré, 155 au plus |
+| Description de `/automatisation-cabinet-cgp` : 160 → 149 caractères, même texte dans Open Graph | `app/automatisation-cabinet-cgp/page.tsx` | idem |
+| Bloc Open Graph propre aux deux pages légales, qui héritaient de l'`og:url` de l'accueil | `app/mentions-legales/page.tsx`, `app/confidentialite/page.tsx` | `og:url` = canonical sur les 6 URL du sitemap |
+
+lastmod du sitemap inchangé : aucun contenu visible n'a été modifié. Retour arrière : `git revert` du commit.
+
 ## 2026-10-27 : site aligné sur ce que fait vraiment Hector
 
 Source : comparaison du site avec le code du dépôt `NadirL05/patrimoine`, confirmation de Nadir du 27/10/2026 sur WhatsApp. Branche `fix/site-aligne-produit`.
