@@ -19,10 +19,10 @@ interface ProcessingRow {
   retention: string;
 }
 
-// Traitements décrits d'après le code réel (mise à jour du 26/10/2026) :
+// Traitements décrits d'après le code réel (mise à jour du 25/12/2026) :
 //   - site hector.agentimpact.fr : app/page.tsx de ce dépôt
 //       Stripe   → liens de paiement STRIPE_LINK_MONTHLY/YEARLY (mode LIVE depuis le 21/08/2026)
-//       Calendly → CALENDLY_URL, ouvert dans un nouvel onglet
+//       Cal.com → BOOKING_URL, ouvert dans un nouvel onglet
 //       Vercel   → hébergement
 //   - application Hector : dépôt NadirL05/patrimoine (apps/api/models/*,
 //     apps/api/config.py, apps/web/vercel.json, apps/web/app/client.tsx).
@@ -33,7 +33,7 @@ interface ProcessingRow {
 const PROCESSINGS: readonly ProcessingRow[] = [
   {
     purpose: "Réservation d'une démonstration",
-    data: "Nom, adresse e-mail, créneau choisi et informations renseignées dans le formulaire Calendly",
+    data: "Nom, adresse e-mail, créneau choisi et informations renseignées dans le formulaire Cal.com",
     legalBasis: "Mesures précontractuelles à la demande de la personne",
     retention: "3 ans à compter du dernier contact",
   },
@@ -65,7 +65,7 @@ const PROCESSINGS: readonly ProcessingRow[] = [
 
 const PROCESSORS: readonly { name: string; role: string }[] = [
   { name: "Vercel Inc.", role: "Hébergement du site hector.agentimpact.fr et de l'application Hector" },
-  { name: "Calendly LLC", role: "Prise de rendez-vous en ligne (widget ouvert sur calendly.com)" },
+  { name: "Cal.com, Inc.", role: "Prise de rendez-vous en ligne (widget ouvert sur cal.com)" },
   {
     name: "Stripe Payments Europe, Ltd.",
     role: "Traitement des paiements et des abonnements (mode réel — un paiement effectué est un débit réel)",
@@ -189,8 +189,8 @@ export default function ConfidentialitePage() {
         <LegalSection title="6. Cookies et mesure d'audience">
           <p>
             Ce site ne dépose aucun cookie de mesure d&apos;audience ni traceur publicitaire. Le module de prise de
-            rendez-vous est fourni par Calendly et ne se charge que lorsque vous cliquez sur un lien Calendly, qui
-            s&apos;ouvre dans un nouvel onglet vers calendly.com ; il dépose alors ses propres traceurs, soumis à la
+            rendez-vous est fourni par Cal.com et ne se charge que lorsque vous cliquez sur un lien Cal.com, qui
+            s&apos;ouvre dans un nouvel onglet vers cal.com ; il dépose alors ses propres traceurs, soumis à la
             politique de confidentialité de son éditeur.
           </p>
           <p>
@@ -202,7 +202,7 @@ export default function ConfidentialitePage() {
         <LegalSection title="7. Sécurité">
           <p>
             Les échanges avec ce site et avec l&apos;application Hector sont chiffrés (HTTPS), de même que la
-            connexion entre l&apos;application et sa base de données. Les données transmises via Calendly ou Stripe sont
+            connexion entre l&apos;application et sa base de données. Les données transmises via Cal.com ou Stripe sont
             hébergées et sécurisées par ces prestataires, sur des infrastructures conformes à leurs standards de
             sécurité respectifs.
           </p>

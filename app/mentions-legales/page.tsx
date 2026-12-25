@@ -81,7 +81,7 @@ export default function MentionsLegalesPage() {
           <p>
             Les informations publiées sur ce site sont fournies à titre indicatif et peuvent être modifiées à tout
             moment. L&apos;éditeur met tout en œuvre pour en assurer l&apos;exactitude, sans pouvoir en garantir
-            l&apos;exhaustivité. Les liens vers des sites tiers (Calendly, Stripe) sont proposés à titre de commodité :
+            l&apos;exhaustivité. Les liens vers des sites tiers (Cal.com, Stripe) sont proposés à titre de commodité :
             leur contenu n&apos;engage pas la responsabilité de l&apos;éditeur.
           </p>
         </LegalSection>
