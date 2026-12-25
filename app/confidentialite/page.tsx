@@ -98,7 +98,7 @@ export default function ConfidentialitePage() {
       kicker="Protection des données"
       title="Politique de confidentialité"
       lead="Ce document décrit les données traitées par le site hector.agentimpact.fr et par l'application Hector (app-hector.agentimpact.fr)."
-      updated="26 octobre 2026"
+      updated="25 décembre 2026"
     >
       <div className="space-y-12">
         <LegalSection title="1. Responsable du traitement">

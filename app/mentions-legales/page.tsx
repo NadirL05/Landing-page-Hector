@@ -17,7 +17,7 @@ export default function MentionsLegalesPage() {
       kicker="Informations légales"
       title="Mentions légales"
       lead="Identification de l'éditeur du site hector.agentimpact.fr, conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique."
-      updated="26 octobre 2026"
+      updated="25 décembre 2026"
     >
       <div className="space-y-12">
         <LegalSection title="1. Éditeur du site">
