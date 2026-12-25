@@ -17,7 +17,7 @@ export default function MentionsLegalesPage() {
       kicker="Informations légales"
       title="Mentions légales"
       lead="Identification de l'éditeur du site hector.agentimpact.fr, conformément à la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique."
-      updated="26 octobre 2026"
+      updated="25 décembre 2026"
     >
       <div className="space-y-12">
         <LegalSection title="1. Éditeur du site">
@@ -81,7 +81,7 @@ export default function MentionsLegalesPage() {
           <p>
             Les informations publiées sur ce site sont fournies à titre indicatif et peuvent être modifiées à tout
             moment. L&apos;éditeur met tout en œuvre pour en assurer l&apos;exactitude, sans pouvoir en garantir
-            l&apos;exhaustivité. Les liens vers des sites tiers (Calendly, Stripe) sont proposés à titre de commodité :
+            l&apos;exhaustivité. Les liens vers des sites tiers (Cal.com, Stripe) sont proposés à titre de commodité :
             leur contenu n&apos;engage pas la responsabilité de l&apos;éditeur.
           </p>
         </LegalSection>

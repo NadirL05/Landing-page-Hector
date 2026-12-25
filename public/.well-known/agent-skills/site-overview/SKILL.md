@@ -24,5 +24,5 @@ Aucune décision d'investissement automatisée — Hector prépare, le CGPI vali
 
 ## Contact
 
-- Démo : https://calendly.com/nadir-lahyani-agentimpact/diagnostic-agentimpact-30-min
+- Démo : https://cal.com/nadir-lahyani-agentimpact/diagnostic-hectorai
 - Éditeur : AgentImpact
